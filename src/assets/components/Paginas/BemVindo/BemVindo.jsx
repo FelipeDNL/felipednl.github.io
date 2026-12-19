@@ -7,7 +7,7 @@ function BemVindo() {
         <h1>--BEM-VINDO :)--</h1>
       </div>
 
-      <p>Eu que fiz esse site sem IA.</p>
+      <p>Eu fiz esse site sem IA.</p>
 
       <p>Caso você tenha um teclado disponível, também é possível usar as setas para cima e para baixo, assim como a tecla Enter para navegar no site. </p>
 
